@@ -1,0 +1,49 @@
+## Build results
+bin/
+obj/
+TestResults/
+artifacts/
+*.dll
+*.exe
+
+## Visual Studio files
+.vs/
+*.user
+*.suo
+
+## NuGet packages
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+## Logs
+*.log
+
+## Rider / JetBrains
+.idea/
+
+## OS generated files
+.DS_Store
+Thumbs.db
+
+## Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+## Visual Studio Code
+.vscode/
+
+## Selenium browser driver executables
+chromedriver.exe
+geckodriver.exe
+msedgedriver.exe
+selenium-drivers/
+
+## Env files
+.env
+.env.*
+
+## Temporary files
+*.tmp
+*.cache
